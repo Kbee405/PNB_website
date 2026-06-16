@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vision & Mission | Druk PNB Bank Limited</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    /* =============================================
+       VISION & MISSION PAGE — DRUK PNB BANK
+       Palette: Maroon #5A0E0E / #7A1515 + Gold #F8BF40
+       ============================================= */
+
+    /* ── PAGE BANNER ── */
+    .vm-banner {
+      background: linear-gradient(135deg, #3A0606 0%, #6B1010 45%, #8E1C1C 100%);
+      padding: 56px 48px 52px;
+      position: relative;
+      overflow: hidden;
+    }
+    .vm-banner::before {
+      content: '';
+      position: absolute;
+      top: -90px; right: -90px;
+      width: 380px; height: 380px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(248,191,64,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .vm-banner::after {
+      content: '';
+      position: absolute;
+      bottom: -50px; left: 60px;
+      width: 220px; height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(248,191,64,0.07) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .vm-banner-inner {
+      position: relative; z-index: 2;
+      display: flex; align-items: center; gap: 22px;
+      max-width: 1240px; margin: 0 auto;
+    }
+    .vm-banner-icon {
+      width: 60px; height: 60px; flex-shrink: 0;
+      background: rgba(248,191,64,0.14);
+      border: 1.5px solid rgba(248,191,64,0.32);
+      border-radius: 16px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px; color: #F8BF40;
+    }
+    .vm-banner-eyebrow {
+      font-size: 11px; font-weight: 600; letter-spacing: 0.14em;
+      text-transform: uppercase; color: rgba(248,191,64,0.58);
+      margin-bottom: 8px;
+    }
+    .vm-banner-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 40px; font-weight: 700; color: #fff;
+      line-height: 1.08; letter-spacing: -0.01em;
+    }
+    .vm-banner-title em { font-style: italic; color: #F8BF40; }
+    .vm-banner-sub {
+      font-size: 13px; color: rgba(255,255,255,0.42);
+      margin-top: 10px; letter-spacing: 0.02em;
+    }
+
+    /* ── GOLD DIVIDER ── */
+    .vm-gold-divider {
+      height: 5px;
+      background: linear-gradient(90deg, #F8BF40 0%, #E8A320 50%, #C8821A 80%, transparent 100%);
+    }
+
+    /* ── MAIN LAYOUT ── */
+    .vm-main {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+    }
+
+    /* ── LEFT PANEL ── */
+    .vm-left {
+      padding: 52px 48px;
+      background: #fff;
+      position: relative;
+    }
+    .vm-left::after {
+      content: '';
+      position: absolute; top: 0; right: 0;
+      width: 1px; height: 100%;
+      background: linear-gradient(to bottom, transparent, #ECD9C6 20%, #ECD9C6 80%, transparent);
+    }
+
+    .vm-block { margin-bottom: 44px; }
+    .vm-block:last-child { margin-bottom: 0; }
+
+    .vm-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      border-radius: 20px; padding: 5px 14px 5px 9px;
+      margin-bottom: 16px;
+    }
+    .vm-badge-vision {
+      background: #FBF0DB;
+      border: 1px solid rgba(248,191,64,0.38);
+    }
+    .vm-badge-mission {
+      background: #FDF1F1;
+      border: 1px solid rgba(122,21,21,0.22);
+    }
+    .vm-badge-dot {
+      width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
+    }
+    .vm-badge-dot-gold { background: #F8BF40; }
+    .vm-badge-dot-maroon { background: #7A1515; }
+    .vm-badge-label {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.11em; text-transform: uppercase;
+    }
+    .vm-badge-vision .vm-badge-label { color: #8E4A00; }
+    .vm-badge-mission .vm-badge-label { color: #7A1515; }
+
+    .vm-heading {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 28px; font-weight: 700; color: #3A0606;
+      margin-bottom: 16px; line-height: 1.15;
+      display: flex; align-items: flex-start; gap: 14px;
+    }
+    .vm-heading-bar {
+      width: 4px; min-height: 34px; border-radius: 2px; flex-shrink: 0; margin-top: 4px;
+    }
+    .vm-heading-bar-gold { background: #F8BF40; }
+    .vm-heading-bar-maroon { background: #7A1515; }
+
+    .vm-text {
+      font-size: 15.5px; line-height: 1.82; color: #4A3C36;
+      padding-left: 18px;
+      border-left: 2.5px solid #F2E4D0;
+    }
+    .vm-text strong { color: #3A0606; font-weight: 600; }
+
+    .vm-separator {
+      width: 100%; height: 1px; margin: 36px 0;
+      background: linear-gradient(90deg, rgba(248,191,64,0.45), rgba(248,191,64,0.08));
+    }
+
+    /* ── RIGHT PANEL ── */
+    .vm-right {
+      background: #5A0E0E;
+      position: relative;
+      overflow: hidden;
+    }
+    .vm-right::before {
+      content: '';
+      position: absolute; top: -70px; right: -70px;
+      width: 260px; height: 260px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(248,191,64,0.10) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .vm-right::after {
+      content: '';
+      position: absolute; bottom: 40px; left: -30px;
+      width: 160px; height: 160px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(248,191,64,0.06) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .vm-right-header {
+      padding: 36px 32px 22px;
+      border-bottom: 1px solid rgba(248,191,64,0.14);
+      position: relative; z-index: 1;
+    }
+    .vm-right-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 24px; font-weight: 700; color: #F8BF40;
+      margin-bottom: 5px;
+    }
+    .vm-right-sub {
+      font-size: 11px; color: rgba(255,255,255,0.38);
+      letter-spacing: 0.07em; text-transform: uppercase;
+    }
+
+    .vm-links {
+      padding: 16px 24px 32px;
+      display: flex; flex-direction: column; gap: 9px;
+      position: relative; z-index: 1;
+    }
+
+    .vm-link {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 16px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(248,191,64,0.11);
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background 0.22s ease, border-color 0.22s ease, transform 0.22s ease;
+      cursor: pointer;
+    }
+    .vm-link:hover {
+      background: rgba(248,191,64,0.11);
+      border-color: rgba(248,191,64,0.32);
+      transform: translateX(5px);
+    }
+    .vm-link-left { display: flex; align-items: center; gap: 12px; }
+    .vm-link-icon {
+      width: 36px; height: 36px; border-radius: 8px; flex-shrink: 0;
+      background: rgba(248,191,64,0.11);
+      border: 1px solid rgba(248,191,64,0.18);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 15px; color: #F8BF40;
+      transition: background 0.22s ease;
+    }
+    .vm-link:hover .vm-link-icon { background: rgba(248,191,64,0.22); }
+    .vm-link-label { font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.82); }
+    .vm-link-arrow { font-size: 12px; color: rgba(248,191,64,0.45); transition: color 0.22s; }
+    .vm-link:hover .vm-link-arrow { color: #F8BF40; }
+
+    /* ── VALUES STRIP ── */
+    .vm-values {
+      background: #6B1010;
+      padding: 32px 48px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      border-top: 1px solid rgba(248,191,64,0.14);
+    }
+    .vm-value {
+      padding: 0 26px;
+      border-right: 1px solid rgba(248,191,64,0.13);
+    }
+    .vm-value:first-child { padding-left: 0; }
+    .vm-value:last-child { border-right: none; }
+    .vm-value-icon {
+      font-size: 20px; color: #F8BF40; margin-bottom: 10px; display: block;
+    }
+    .vm-value-title {
+      font-size: 14px; font-weight: 600; color: #fff; margin-bottom: 5px;
+    }
+    .vm-value-desc {
+      font-size: 12.5px; color: rgba(255,255,255,0.40); line-height: 1.6;
+    }
+
+    /* ── PAGE FOOTER STRIP ── */
+    .vm-footer-strip {
+      background: #2E0606;
+      padding: 14px 48px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .vm-footer-copy { font-size: 12px; color: rgba(255,255,255,0.25); }
+    .vm-footer-rma {
+      display: flex; align-items: center; gap: 7px;
+      font-size: 12px; color: rgba(248,191,64,0.42);
+    }
+    .vm-footer-rma-dot {
+      width: 4px; height: 4px; border-radius: 50%;
+      background: rgba(248,191,64,0.38); flex-shrink: 0;
+    }
+
+    /* ── STICKY BREADCRUMB ── */
+    .vm-breadcrumb {
+      position: sticky;
+      top: calc(38px + 68px); /* ticker + navbar */
+      z-index: 900;
+      background: #fff;
+      border-bottom: 1px solid #ECD9C6;
+      box-shadow: 0 2px 8px rgba(90,14,14,0.06);
+      transition: top 0.28s ease;
+    }
+    .vm-breadcrumb.ticker-hidden {
+      top: 68px;
+    }
+    .vm-breadcrumb-inner {
+      max-width: 1240px; margin: 0 auto;
+      padding: 11px 48px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .vm-bc-trail {
+      display: flex; align-items: center; gap: 0;
+      font-size: 13px;
+    }
+    .vm-bc-item {
+      display: flex; align-items: center; gap: 0;
+      color: #8C7B72;
+    }
+    .vm-bc-item a {
+      color: #8C7B72; text-decoration: none;
+      transition: color 0.2s;
+      padding: 2px 4px;
+      border-radius: 4px;
+    }
+    .vm-bc-item a:hover { color: #7A1515; background: #FDF1F1; }
+    .vm-bc-sep {
+      margin: 0 6px;
+      color: #C9BFB8;
+      font-size: 11px;
+    }
+    .vm-bc-current {
+      font-weight: 600; color: #7A1515;
+      padding: 2px 8px;
+      background: #FDF1F1;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+    .vm-bc-actions {
+      display: flex; align-items: center; gap: 10px;
+    }
+    .vm-bc-share {
+      display: flex; align-items: center; gap: 6px;
+      font-size: 12.5px; color: #8C7B72;
+      padding: 5px 12px;
+      border: 1px solid #EAE4DF;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #fff;
+      transition: all 0.2s;
+      text-decoration: none;
+    }
+    .vm-bc-share:hover { border-color: #F8BF40; color: #7A1515; background: #FBF0DB; }
+    .vm-bc-share i { font-size: 12px; }
+    .vm-bc-home-btn {
+      display: flex; align-items: center; gap: 6px;
+      font-size: 12.5px; color: #fff;
+      padding: 5px 14px;
+      background: #7A1515;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.2s;
+      font-weight: 500;
+    }
+    .vm-bc-home-btn:hover { background: #5A0E0E; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .vm-main { grid-template-columns: 1fr; }
+      .vm-left::after { display: none; }
+      .vm-right { min-height: auto; }
+      .vm-values {
+        grid-template-columns: 1fr 1fr;
+        padding: 28px 24px;
+        gap: 24px;
+      }
+      .vm-value { padding: 0; border-right: none; }
+      .vm-banner { padding: 40px 24px 36px; }
+      .vm-left { padding: 36px 24px; }
+      .vm-breadcrumb-inner { padding: 10px 24px; }
+      .vm-bc-actions { display: none; }
+    }
+
+    @media (max-width: 560px) {
+      .vm-banner-title { font-size: 28px; }
+      .vm-values { grid-template-columns: 1fr; }
+      .vm-footer-strip { flex-direction: column; gap: 6px; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       TICKER
+  ═══════════════════════════════════════════ -->
+  <div class="ticker-bar" id="tickerBar">
+    <div class="ticker-inner">
+      <span class="ticker-label"><i class="fas fa-rss"></i> Latest Updates</span>
+      <div class="ticker-track">
+        <div class="ticker-content">
+          <span>New Interest Rates on Fixed Deposits effective 1st May 2026 &nbsp;•&nbsp;</span>
+          <span>BDBL &amp; DPNBL Joint Auction Notification — <a href="#">View Details</a> &nbsp;•&nbsp;</span>
+          <span>16th AGM Proxy Form now available for download &nbsp;•&nbsp;</span>
+          <span>Vacancy: Deputy Chief Executive Officer — Applications open &nbsp;•&nbsp;</span>
+          <span>Toll Free: <strong>1313</strong> | Mon–Fri 9AM–5PM &nbsp;•&nbsp;</span>
+          <span>New Interest Rates on Fixed Deposits effective 1st May 2026 &nbsp;•&nbsp;</span>
+          <span>BDBL &amp; DPNBL Joint Auction Notification — <a href="#">View Details</a> &nbsp;•&nbsp;</span>
+        </div>
+      </div>
+    </div>
+    <button class="ticker-close" id="tickerClose"><i class="fas fa-times"></i></button>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-emblem">
+          <img src="images/lago.webp" alt="Druk PNB Bank Logo"/>
+        </div>
+        <div class="logo-words">
+          <span class="logo-name">Druk PNB</span>
+          <span class="logo-tag">Bank Limited</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <div class="nav-group has-mega">
+          <button class="nav-btn" type="button">About Us <i class="fas fa-angle-down"></i></button>
+          <div class="mega-panel">
+            <div class="mega-col">
+              <span class="mega-head">Company</span>
+              <a href="vission.html"><i class="fas fa-eye"></i> Vision &amp; Mission</a>
+              <a href="#"><i class="fas fa-chart-pie"></i> Financials</a>
+              <a href="#"><i class="fas fa-users"></i> Board &amp; Management</a>
+              <a href="#"><i class="fas fa-sitemap"></i> Organogram</a>
+            </div>
+            <div class="mega-col">
+              <span class="mega-head">Governance</span>
+              <a href="#"><i class="fas fa-handshake"></i> Key Commitments</a>
+              <a href="#"><i class="fas fa-scroll"></i> Model Code of Conduct</a>
+              <a href="#"><i class="fas fa-user-tie"></i> Director Responsibilities</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-group has-mega">
+          <button class="nav-btn">Personal <i class="fas fa-angle-down"></i></button>
+          <div class="mega-panel">
+            <div class="mega-col">
+              <span class="mega-head">Accounts</span>
+              <a href="#"><i class="fas fa-piggy-bank"></i> Saving Funds Account</a>
+              <a href="#"><i class="fas fa-sync"></i> Recurring Account</a>
+              <a href="#"><i class="fas fa-lock"></i> Fixed Deposit Account</a>
+              <a href="#"><i class="fas fa-university"></i> Current Account</a>
+            </div>
+            <div class="mega-col">
+              <span class="mega-head">Services</span>
+              <a href="#"><i class="fas fa-paper-plane"></i> Remit Bhutan</a>
+              <a href="#"><i class="fas fa-percentage"></i> Interest Rates &amp; Charges</a>
+              <a href="#"><i class="fas fa-calculator"></i> Loan Schemes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-group has-mega">
+          <button class="nav-btn">Business <i class="fas fa-angle-down"></i></button>
+          <div class="mega-panel">
+            <div class="mega-col">
+              <span class="mega-head">Sectors</span>
+              <a href="#"><i class="fas fa-store"></i> SME Sector</a>
+              <a href="#"><i class="fas fa-exchange-alt"></i> Traders Finance</a>
+            </div>
+            <div class="mega-col">
+              <span class="mega-head">Corporate</span>
+              <a href="#"><i class="fas fa-building"></i> Loan Against Lease Rentals</a>
+              <a href="#"><i class="fas fa-file-invoice-dollar"></i> Unclaimed Dividend</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-group has-mega">
+          <button class="nav-btn">Remittance <i class="fas fa-angle-down"></i></button>
+          <div class="mega-panel">
+            <div class="mega-col">
+              <span class="mega-head">Transfer Services</span>
+              <a href="#"><i class="fas fa-globe-asia"></i> Inward International (FCY)</a>
+              <a href="#"><i class="fas fa-rupee-sign"></i> Inward from India</a>
+              <a href="#"><i class="fas fa-arrow-right"></i> Remittance to PNB India</a>
+              <a href="#"><i class="fas fa-bolt"></i> BIRT – Inter-Bank Real Time</a>
+            </div>
+          </div>
+        </div>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-link" href="emi.html"><i class="fas fa-calculator" style="margin-right:5px;font-size:0.8rem;"></i>EMI Calculator</a>
+        
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://www.onlinepnbbhutan.in/drukpnbret/AuthenticationController?__START_TRAN_FLAG__=Y" target="_blank" class="btn-ibanking">
+          <i class="fas fa-laptop"></i> Internet Banking
+        </a>
+       <button class="btn-account" onclick="openModal()">
+  <i class="fas fa-user-plus"></i> Open Account
+</button>
+        <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════
+       VISION PAGE CONTENT
+  ═══════════════════════════════════════════ -->
+
+  <!-- ═══════════════════════════════════════════
+       STICKY BREADCRUMB
+  ═══════════════════════════════════════════ -->
+  <div class="vm-breadcrumb" id="vmBreadcrumb">
+    <div class="vm-breadcrumb-inner">
+      <nav class="vm-bc-trail" aria-label="Breadcrumb">
+        <span class="vm-bc-item">
+          <a href="index.html"><i class="fas fa-home" style="font-size:12px;margin-right:4px;"></i>Home</a>
+        </span>
+        <span class="vm-bc-sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="vm-bc-item">
+          <a href="#">About Us</a>
+        </span>
+        <span class="vm-bc-sep"><i class="fas fa-chevron-right"></i></span>
+        <span class="vm-bc-current">Vision &amp; Mission</span>
+      </nav>
+
+    </div>
+  </div>
+
+  <!-- BANNER -->
+  <div class="vm-banner">
+    <div class="vm-banner-inner">
+      <div class="vm-banner-icon">
+        <i class="fas fa-eye"></i>
+      </div>
+      <div>
+        <div class="vm-banner-eyebrow">About Druk PNB Bank Limited</div>
+        <div class="vm-banner-title">Vision &amp; <em>Mission</em></div>
+        <div class="vm-banner-sub">Regulated by the Royal Monetary Authority of Bhutan &nbsp;·&nbsp; Established 2010</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GOLD DIVIDER -->
+  <div class="vm-gold-divider"></div>
+
+  <!-- MAIN 2-COLUMN -->
+  <div class="vm-main">
+
+    <!-- LEFT: Vision & Mission text -->
+    <div class="vm-left">
+
+      <!-- VISION -->
+      <div class="vm-block">
+        <div class="vm-badge vm-badge-vision">
+          <span class="vm-badge-dot vm-badge-dot-gold"></span>
+          <span class="vm-badge-label">Vision</span>
+        </div>
+        <div class="vm-heading">
+          <div class="vm-heading-bar vm-heading-bar-gold"></div>
+          <span>Most Preferred Bank</span>
+        </div>
+        <p class="vm-text">
+          To position Druk PNB Bank Ltd. as the <strong>"Most Preferred Bank"</strong> for customers,
+          the <strong>"Best Place to Work In"</strong> for employees, and a
+          <strong>"Benchmark of Excellence"</strong> for the industry.
+        </p>
+      </div>
+
+      <div class="vm-separator"></div>
+
+      <!-- MISSION -->
+      <div class="vm-block">
+        <div class="vm-badge vm-badge-mission">
+          <span class="vm-badge-dot vm-badge-dot-maroon"></span>
+          <span class="vm-badge-label">Mission</span>
+        </div>
+        <div class="vm-heading">
+          <div class="vm-heading-bar vm-heading-bar-maroon"></div>
+          <span>Serving Every Bhutanese</span>
+        </div>
+        <p class="vm-text">
+          Providing <strong>personalized, efficient, quick</strong> and competitively priced financial
+          services and implementing sound policies in order to benefit
+          <strong>clients, staff, investors</strong> and the community.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: Quick Links -->
+    <div class="vm-right">
+      <div class="vm-right-header">
+        <div class="vm-right-title">Personal Banking</div>
+        <div class="vm-right-sub">Quick access to all services</div>
+      </div>
+
+      <div class="vm-links">
+
+        <a href="#" class="vm-link">
+          <div class="vm-link-left">
+            <div class="vm-link-icon"><i class="fas fa-paper-plane"></i></div>
+            <span class="vm-link-label">Remit Bhutan</span>
+          </div>
+          <span class="vm-link-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+
+        <a href="#" class="vm-link">
+          <div class="vm-link-left">
+            <div class="vm-link-icon"><i class="fas fa-sync"></i></div>
+            <span class="vm-link-label">Recurring Account</span>
+          </div>
+          <span class="vm-link-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+
+        <a href="#" class="vm-link">
+          <div class="vm-link-left">
+            <div class="vm-link-icon"><i class="fas fa-calculator"></i></div>
+            <span class="vm-link-label">Loan Schemes</span>
+          </div>
+          <span class="vm-link-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+
+        <a href="#" class="vm-link">
+          <div class="vm-link-left">
+            <div class="vm-link-icon"><i class="fas fa-piggy-bank"></i></div>
+            <span class="vm-link-label">Saving Funds Account</span>
+          </div>
+          <span class="vm-link-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+
+        <a href="#" class="vm-link">
+          <div class="vm-link-left">
+            <div class="vm-link-icon"><i class="fas fa-university"></i></div>
+            <span class="vm-link-label">Current Account</span>
+          </div>
+          <span class="vm-link-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+
+        <a href="emi.html" class="vm-link">
+          <div class="vm-link-left">
+            <div class="vm-link-icon"><i class="fas fa-calculator"></i></div>
+            <span class="vm-link-label">EMI Calculator</span>
+          </div>
+          <span class="vm-link-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+
+        <a href="#" class="vm-link">
+          <div class="vm-link-left">
+            <div class="vm-link-icon"><i class="fas fa-percentage"></i></div>
+            <span class="vm-link-label">Interest Rates &amp; Service Charges</span>
+          </div>
+          <span class="vm-link-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+
+      </div>
+    </div>
+
+  </div><!-- /vm-main -->
+
+  <!-- VALUES STRIP -->
+  <div class="vm-values">
+    <div class="vm-value">
+      <i class="fas fa-handshake vm-value-icon"></i>
+      <div class="vm-value-title">Customer First</div>
+      <div class="vm-value-desc">Personalized service for every client</div>
+    </div>
+    <div class="vm-value">
+      <i class="fas fa-shield-alt vm-value-icon"></i>
+      <div class="vm-value-title">Trust &amp; Integrity</div>
+      <div class="vm-value-desc">Sound policies, transparent governance</div>
+    </div>
+    <div class="vm-value">
+      <i class="fas fa-users vm-value-icon"></i>
+      <div class="vm-value-title">Community Growth</div>
+      <div class="vm-value-desc">Uplifting Bhutan's financial well-being</div>
+    </div>
+    <div class="vm-value">
+      <i class="fas fa-award vm-value-icon"></i>
+      <div class="vm-value-title">Excellence</div>
+      <div class="vm-value-desc">Benchmark of the industry in Bhutan</div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="fb-logo">
+              <img src="images/lago.webp" alt="Druk PNB Bank"/>
+              <div>
+                <span>Druk PNB</span>
+                <small>Bank Limited</small>
+              </div>
+            </div>
+            <p>Committed to the financial well-being of every Bhutanese — Your Partner in Growth since 2010. Regulated by the Royal Monetary Authority of Bhutan.</p>
+            <div class="fb-contact">
+              <span><i class="fas fa-phone-alt"></i> Toll Free: 1313</span>
+              <span><i class="fas fa-map-marker-alt"></i> Chang Lam, Thimphu</span>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h5>Personal Banking</h5>
+            <ul>
+              <li><a href="https://drukpnbbank.bt/personal-banking/saving-funds-account/" target="_blank">Saving Funds Account</a></li>
+              <li><a href="https://drukpnbbank.bt/personal-banking/recurring-account/" target="_blank">Recurring Account</a></li>
+              <li><a href="https://drukpnbbank.bt/personal-banking/fixed-deposit-account/" target="_blank">Fixed Deposit Account</a></li>
+              <li><a href="https://drukpnbbank.bt/personal-banking/current-account/" target="_blank">Current Account</a></li>
+              <li><a href="https://drukpnbbank.bt/personal-banking/remit-bhutan/" target="_blank">Remit Bhutan</a></li>
+              <li><a href="https://drukpnbbank.bt/loan-schemes/" target="_blank">Loan Schemes</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Business &amp; Corporate</h5>
+            <ul>
+              <li><a href="https://drukpnbbank.bt/business-sector/sme-sector/" target="_blank">SME Sector</a></li>
+              <li><a href="https://drukpnbbank.bt/business-sector/traders-finance/" target="_blank">Traders Finance</a></li>
+              <li><a href="https://drukpnbbank.bt/loan-schemes/corporate-banking/loan-against-future-lease-rentals/" target="_blank">Loan Against Lease Rentals</a></li>
+              <li><a href="https://drukpnbbank.bt/unclaimed-dividend/" target="_blank">Unclaimed Dividend</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="vission.html">Vision &amp; Mission</a></li>
+              <li><a href="https://drukpnbbank.bt/financials/" target="_blank">Financials</a></li>
+              <li><a href="https://drukpnbbank.bt/about-us/bod-management-team/" target="_blank">Board &amp; Management</a></li>
+              <li><a href="https://drukpnbbank.bt/category/career/" target="_blank">Career Opportunities</a></li>
+              <li><a href="https://www.onlinepnbbhutan.in/drukpnbret/AuthenticationController?__START_TRAN_FLAG__=Y" target="_blank">Internet Banking</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Druk PNB Bank Limited. All rights reserved. Regulated by the <strong>Royal Monetary Authority of Bhutan</strong>.</p>
+        <div class="fb-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Disclaimer</a>
+          <a href="https://drukpnbbank.bt/atm-branch-location/" target="_blank">Branch Locator</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       OPEN ACCOUNT MODAL
+  ═══════════════════════════════════════════ -->
+  <div class="modal-bg" id="modalBg">
+    <div class="modal-box" id="modalBox">
+      <button class="modal-x" onclick="closeModal()"><i class="fas fa-times"></i></button>
+      <div class="modal-logo">
+        <img src="images/lago.webp" alt="Druk PNB Bank"/>
+        <div>
+          <span>Druk PNB Bank</span>
+          <small>Open Account Online</small>
+        </div>
+      </div>
+      <h2>Open Your Account</h2>
+      <p>Fill in your details to get started. Our team will reach you within 24 hours.</p>
+      <form id="accountForm" novalidate>
+        <div class="frow">
+          <div class="fgroup">
+            <label>First Name</label>
+            <input type="text" placeholder="Tshering" required/>
+          </div>
+          <div class="fgroup">
+            <label>Last Name</label>
+            <input type="text" placeholder="Wangmo" required/>
+          </div>
+        </div>
+        <div class="fgroup">
+          <label>CID / Citizenship Number</label>
+          <input type="text" placeholder="10101000XXXXX" required/>
+        </div>
+        <div class="fgroup">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+975 17 xxxxxx" required/>
+        </div>
+        <div class="fgroup">
+          <label>Account Type</label>
+          <select>
+            <option>Saving Funds Account</option>
+            <option>Current Account</option>
+            <option>Fixed Deposit Account</option>
+            <option>Recurring Account</option>
+          </select>
+        </div>
+        <button type="submit" class="cta-primary full">Submit Application <i class="fas fa-arrow-right"></i></button>
+      </form>
+      <p class="modal-note">Already have an account? <a href="https://www.onlinepnbbhutan.in/drukpnbret/AuthenticationController?__START_TRAN_FLAG__=Y" target="_blank">Login to Internet Banking</a></p>
+    </div>
+  </div>
+
+  <div class="toast-msg" id="toast"></div>
+  <button class="btt" id="btt" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+  <script>
+    // Adjust breadcrumb top when ticker is dismissed
+    const tickerCloseBtn = document.getElementById('tickerClose');
+    const vmBreadcrumb   = document.getElementById('vmBreadcrumb');
+    if (tickerCloseBtn && vmBreadcrumb) {
+      tickerCloseBtn.addEventListener('click', function() {
+        setTimeout(function() {
+          vmBreadcrumb.classList.add('ticker-hidden');
+        }, 100);
+      });
+    }
+  </script>
+</body>
+</html>
